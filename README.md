@@ -4,7 +4,7 @@
 
 ## About Me 👉
 
-- I am a Java Backend Developer (fresher) passionate about designing and developing RESTful APIs. I have worked with technologies like Spring Boot , Spring Security , Postman for (API) Testing ,  MySQL, and  Git, and I focus on writing clean and maintainable code. I am currently enhancing my skills by building practical backend projects and learning system design fundamentals.
+- I am a Java Backend Developer (fresher) passionate about designing and developing RESTful APIs. I have worked with  Spring Boot , Spring Security , Postman for (API) Testing ,  MySQL, and  Git, and I focus on writing clean and maintainable code. I am currently enhancing my skills by building practical backend projects and learning system design fundamentals.
 
 ##  🌱 Currently Learning 👉
 
